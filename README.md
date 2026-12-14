@@ -10,15 +10,19 @@
 ## About Me
 
 - 🎓 Computer Science student at UCF, graduating in Summer 2027.
-- 💻 Interested in Software Engineering, Mobile Development and Full-Stack Development.
+- 💻 Interested in Software Engineering, Mobile Development, and Full-Stack Development.
 - 🔍 Seeking Software Engineering Internship opportunities for 2027.
-- 📫 How to reach me: **derangosch@gmail.com**
+- 📫 Email: **derangosch@gmail.com**
+- 💼 LinkedIn: **[Daniel Rangosch](https://www.linkedin.com/in/daniel-rangosch/)**
 
 ## Featured Projects
 
-- **[ParkMark](https://github.com/Rxsch/ParkMark)** — Native Android parking management application.
-- **[EchoSystem](https://github.com/agus-marmor/EchoSystem)** — Collaborative full-stack application with a React Native mobile client.
+- **[ParkMark](https://github.com/Rxsch/ParkMark)** — Native Android parking management application built with Java, SQLite, and Google Maps.
+
+- **[EchoSystem](https://github.com/agus-marmor/EchoSystem)** — Collaborative full-stack application with a React Native and TypeScript mobile client.
+
 - **[FOG](https://github.com/Rxsch/FOG)** — First-person psychological horror game developed with Unity and C#.
+
 - **[Portfolio](https://github.com/Rxsch/MyFirstPortfolio)** — Personal developer portfolio website.
 
 ## Languages
@@ -30,9 +34,19 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="Swift" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS" width="40" height="40"/>
+</p>
+
+## Connect with Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/daniel-rangosch/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="40" height="40"/>
+  </a>
+  <a href="mailto:derangosch@gmail.com">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Gmail" width="40" height="40"/>
+  </a>
 </p>
 
 <!-- Snake -->
