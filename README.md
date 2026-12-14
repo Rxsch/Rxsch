@@ -5,9 +5,9 @@
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=rxsch&label=Profile%20views&color=0e75b6&style=flat" alt="rxsch" />
-  <a href="https://github.com/Rxsch/Rxsch/blob/main/Daniel_Rangosch_Resume.pdf">
-    <img src="https://img.shields.io/badge/Resume-View_PDF-0e75b6?style=flat" alt="View Resume" />
-  </a>
+<a href="https://github.com/rangosch/rangosch/blob/main/Daniel_Rangosch_Resume.pdf">
+  <img src="https://img.shields.io/badge/Resume-View_PDF-0e75b6?style=flat" alt="View Resume" />
+</a>
 </p>
 
 ## About Me
