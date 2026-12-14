@@ -5,6 +5,9 @@
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=rxsch&label=Profile%20views&color=0e75b6&style=flat" alt="rxsch" />
+  <a href="https://github.com/Rxsch/Rxsch/blob/main/Daniel_Rangosch_Resume.pdf">
+    <img src="https://img.shields.io/badge/Resume-View_PDF-0e75b6?style=flat" alt="View Resume" />
+  </a>
 </p>
 
 ## About Me
@@ -12,8 +15,6 @@
 - 🎓 Computer Science student at UCF, graduating in Summer 2027.
 - 💻 Interested in Software Engineering, Mobile Development, and Full-Stack Development.
 - 🔍 Seeking Software Engineering Internship opportunities for 2027.
-- 📫 Email: **derangosch@gmail.com**
-- 💼 LinkedIn: **[Daniel Rangosch](https://www.linkedin.com/in/daniel-rangosch/)**
 
 ## Featured Projects
 
